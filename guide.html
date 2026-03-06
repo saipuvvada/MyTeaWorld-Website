@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewing Guide | My TeaWorld</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/guide.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/brewing.js" defer></script>
+</head>
+
+<body class="bg-gray">
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <a href="index.html" class="logo" aria-label="My TeaWorld Home" style="display: flex; align-items: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" height="35" fill="currentColor">
+                <path d="M8,15 C8,25 14,32 22,32 C30,32 36,25 36,15 Z" fill="none" stroke="currentColor"
+                    stroke-width="2" />
+                <path d="M36,18 C40,18 42,20 42,23 C42,26 40,28 35,29" fill="none" stroke="currentColor"
+                    stroke-width="2" />
+                <path d="M22,12 C22,12 28,6 22,2 C16,6 22,12 22,12 Z" fill="currentColor" />
+                <text x="50" y="28"
+                    style="font-family: var(--font-heading); font-size: 24px; font-weight: 700; letter-spacing: 1px;"
+                    fill="currentColor">My TeaWorld</text>
+            </svg>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse.html">Browse</a></li>
+            <li><a href="about.html">Philosophy</a></li>
+            <li><a href="guide.html" class="active">Guide</a></li>
+            <li>
+                <a href="#" class="cart-icon-wrapper" id="cartNavIcon" aria-label="Open Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" style="display: none;">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Guide Container -->
+    <main class="container section-padding pb-0 interactive-guide-wrapper">
+        <div class="header-text reveal text-center">
+            <h1>The Art of Steeping</h1>
+            <p>Select a tea type below to discover the exact parameters necessary to extract the most delicate, complex
+                tasting notes without scalding the leaves.</p>
+        </div>
+
+        <div class="interactive-stage reveal delay-1">
+
+            <!-- Category Tabs -->
+            <div class="tea-type-selector">
+                <button class="tea-tab active" data-type="green">Sencha & Green</button>
+                <button class="tea-tab" data-type="white">White & Silver Needle</button>
+                <button class="tea-tab" data-type="oolong">Oolong</button>
+                <button class="tea-tab" data-type="black">Black & Pu'erh</button>
+            </div>
+
+            <div class="dashboard-panel">
+
+                <!-- Left: Animation/Visual Area -->
+                <div class="visual-panel">
+                    <div class="kettle-illustration">
+                        <svg viewBox="0 0 100 100" class="kettle">
+                            <path d="M60 40 Q 60 20 50 20 Q 40 20 40 40 L 40 80 Q 40 90 50 90 Q 60 90 60 80 Z"
+                                fill="var(--primary)" />
+                            <path d="M35 50 L 25 35 Q 20 30 25 25" stroke="var(--primary)" stroke-width="4" fill="none"
+                                stroke-linecap="round" />
+                            <path class="steam steam-1" d="M50 15 Q 45 5 50 -5" stroke="#ccc" stroke-width="3"
+                                fill="none" />
+                            <path class="steam steam-2" d="M40 10 Q 30 0 40 -15" stroke="#ccc" stroke-width="2"
+                                fill="none" />
+                        </svg>
+                        <div class="temp-display">
+                            <span id="tempValue" class="count-up">175</span><span class="degree">°F</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Data Metrics -->
+                <div class="metrics-panel">
+                    <h2 id="teaTitle">Japanese Green Teas</h2>
+                    <p id="teaDescription" class="desc-text">Green teas are unoxidized and extremely delicate. Boiling
+                        water will scald the leaves and draw out bitter tannins. Use cooler water to extract sweet,
+                        umami notes.</p>
+
+                    <div class="specs-grid mt-4">
+                        <div class="spec-card highlight">
+                            <span class="label">Ideal Temp</span>
+                            <span id="specTemp" class="val">175°F (80°C)</span>
+                        </div>
+                        <div class="spec-card highlight">
+                            <span class="label">Steep Time</span>
+                            <span id="specTime" class="val">1.5 - 2 mins</span>
+                        </div>
+                        <div class="spec-card">
+                            <span class="label">Leaf Ratio</span>
+                            <span id="specRatio" class="val">3g / 8oz</span>
+                        </div>
+                        <div class="spec-card">
+                            <span class="label">Infusions</span>
+                            <span id="specInfusions" class="val">Up to 3</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Shopping Cart UI (Standard Include) -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody"></div>
+        <div class="cart-footer">
+            <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+            <div class="summary-row"><span>Estimated Tax</span><span id="cartTax">$0.00</span></div>
+            <div class="summary-row"><span>Shipping</span><span id="cartShipping">$0.00</span></div>
+            <div class="summary-row summary-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn" disabled>Proceed to Checkout</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

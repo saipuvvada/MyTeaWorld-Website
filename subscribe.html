@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The My TeaWorld Subscription | Monthly Tea Box</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/subscribe.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+</head>
+
+<body class="bg-gray">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo" aria-label="My TeaWorld Home" style="display: flex; align-items: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" height="35" fill="currentColor">
+                <path d="M8,15 C8,25 14,32 22,32 C30,32 36,25 36,15 Z" fill="none" stroke="currentColor"
+                    stroke-width="2" />
+                <path d="M36,18 C40,18 42,20 42,23 C42,26 40,28 35,29" fill="none" stroke="currentColor"
+                    stroke-width="2" />
+                <path d="M22,12 C22,12 28,6 22,2 C16,6 22,12 22,12 Z" fill="currentColor" />
+                <text x="50" y="28"
+                    style="font-family: var(--font-heading); font-size: 24px; font-weight: 700; letter-spacing: 1px;"
+                    fill="currentColor">My TeaWorld</text>
+            </svg>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse.html">Browse</a></li>
+            <li><a href="about.html">Philosophy</a></li>
+            <li><a href="guide.html">Guide</a></li>
+            <li><a href="subscribe.html" class="active" style="color: var(--primary); font-weight: 500;">Subscribe</a>
+            </li>
+            <li>
+                <a href="#" class="cart-icon-wrapper" id="cartNavIcon" aria-label="Open Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" style="display: none;">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Subscription Hero -->
+    <header class="sub-hero">
+        <div class="sub-hero-content container reveal">
+            <div class="sub-text">
+                <span class="eyebrow">The My TeaWorld Membership</span>
+                <h1>A World of Tea,<br>Delivered Monthly.</h1>
+                <p>Discover hyper-rare batches, seasonal harvests, and expertly curated tasting flights shipped directly
+                    to your door.</p>
+                <a href="#tiers" class="btn btn-primary mt-4">View Memberships</a>
+            </div>
+            <div class="sub-visual">
+                <!-- Abstract floating animation box representing the delivery -->
+                <div class="delivery-box-anim">
+                    <div class="floating-box">
+                        <svg viewBox="0 0 100 100" class="tea-box-svg">
+                            <rect x="20" y="30" width="60" height="50" fill="var(--primary)" rx="4" />
+                            <rect x="15" y="25" width="70" height="15" fill="#1f372a" rx="2" />
+                            <!-- Ribbon detail -->
+                            <rect x="45" y="25" width="10" height="55" fill="var(--accent)" />
+                        </svg>
+                        <div class="sparkle s1">✨</div>
+                        <div class="sparkle s2">✨</div>
+                        <div class="sparkle s3">✨</div>
+                    </div>
+                    <div class="box-shadow"></div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative leaf SVG in background -->
+        <svg class="bg-leaf" viewBox="0 0 100 100" fill="none" stroke="rgba(44, 76, 59, 0.05)" stroke-width="2">
+            <path d="M10,90 Q50,90 50,50 Q50,10 90,10 Q50,10 50,50 Q50,90 10,90 Z" />
+        </svg>
+    </header>
+
+    <!-- How It Works -->
+    <section class="how-it-works section-padding">
+        <div class="container text-center reveal">
+            <h2 class="mb-5" style="font-size: 2.5rem; color: var(--text-dark);">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h3>Choose Your Tier</h3>
+                    <p>Select a membership level based on your palate and caffeine preferences.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h3>We Curate</h3>
+                    <p>Our sommeliers select three unique, seasonal teas from our private reserves.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h3>You Discover</h3>
+                    <p>Receive your box on the 1st of every month, complete with tasting notes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tiers -->
+    <section id="tiers" class="pricing-section section-padding highlight-bg">
+        <div class="container reveal">
+            <div class="pricing-header text-center mb-5">
+                <h2 style="font-size: 3rem; color: var(--text-dark);">Membership Tiers</h2>
+                <p style="color: #666; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Cancel, pause, or switch
+                    your tier at absolutely any time. Free shipping on all boxes.</p>
+            </div>
+
+            <div class="tier-grid">
+
+                <!-- Tier 1 -->
+                <div class="tier-card">
+                    <div class="tier-header">
+                        <h3>The Casual Steeper</h3>
+                        <div class="tier-price"><span class="currency">$</span>24<span class="period">/mo</span></div>
+                    </div>
+                    <div class="tier-body">
+                        <p class="tier-desc">Perfect for daily drinkers looking to explore popular loose-leaf varieties.
+                        </p>
+                        <ul class="tier-features">
+                            <li>Includes 3 premium teas (30g each)</li>
+                            <li>Tasting notes & brewing cards</li>
+                            <li>10% off the main store</li>
+                        </ul>
+                        <!-- Standard Cart Injection via JS dataset -->
+                        <button class="btn btn-outline tier-btn add-to-cart-action" data-id="sub_casual"
+                            data-name="Box: The Casual Steeper" data-price="24.00"
+                            data-img="assets/images/tea_cafe.png">Subscribe Now</button>
+                    </div>
+                </div>
+
+                <!-- Tier 2 (Featured) -->
+                <div class="tier-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="tier-header">
+                        <h3>The Connoisseur</h3>
+                        <div class="tier-price"><span class="currency">$</span>48<span class="period">/mo</span></div>
+                    </div>
+                    <div class="tier-body">
+                        <p class="tier-desc">Our flagship box. Access to small-batch, seasonal, and highly sought-after
+                            harvests.</p>
+                        <ul class="tier-features">
+                            <li>Includes 4 rare teas (40g each)</li>
+                            <li>Detailed terroir & farmer stories</li>
+                            <li>Early access to limited drops</li>
+                            <li>15% off the main store</li>
+                        </ul>
+                        <button class="btn btn-primary tier-btn add-to-cart-action" data-id="sub_connoisseur"
+                            data-name="Box: The Connoisseur" data-price="48.00"
+                            data-img="assets/images/tea_cafe.png">Subscribe Now</button>
+                    </div>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="tier-card">
+                    <div class="tier-header">
+                        <h3>The Collector</h3>
+                        <div class="tier-price"><span class="currency">$</span>110<span class="period">/mo</span></div>
+                    </div>
+                    <div class="tier-body">
+                        <p class="tier-desc">For the obsessive. Antique pu'erh cakes, competition-grade oolongs, and
+                            masterpiece whites.</p>
+                        <ul class="tier-features">
+                            <li>Includes 2 ultra-rare teas</li>
+                            <li>Exclusive teaware gifts</li>
+                            <li>Direct line to our head sommelier</li>
+                            <li>20% off the main store</li>
+                        </ul>
+                        <button class="btn btn-outline tier-btn add-to-cart-action" data-id="sub_collector"
+                            data-name="Box: The Collector" data-price="110.00"
+                            data-img="assets/images/tea_cafe.png">Subscribe Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" height="30" fill="currentColor">
+                    <path d="M8,15 C8,25 14,32 22,32 C30,32 36,25 36,15 Z" fill="none" stroke="currentColor"
+                        stroke-width="2" />
+                    <path d="M36,18 C40,18 42,20 42,23 C42,26 40,28 35,29" fill="none" stroke="currentColor"
+                        stroke-width="2" />
+                    <path d="M22,12 C22,12 28,6 22,2 C16,6 22,12 22,12 Z" fill="currentColor" />
+                    <text x="50" y="28"
+                        style="font-family: var(--font-heading); font-size: 24px; font-weight: 700; letter-spacing: 1px;"
+                        fill="currentColor">My TeaWorld</text>
+                </svg>
+                <p class="mt-4" style="color: #888;">Curating the world's finest teas.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="browse.html">Black Tea</a></li>
+                    <li><a href="browse.html">Green Tea</a></li>
+                    <li><a href="browse.html">Oolong Tea</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 My TeaWorld Tea Collection. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart UI Component -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody"></div>
+        <div class="cart-footer">
+            <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+            <div class="summary-row"><span>Estimated Tax</span><span id="cartTax">$0.00</span></div>
+            <div class="summary-row"><span>Shipping</span><span id="cartShipping">$0.00</span></div>
+            <div class="summary-row summary-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn" disabled>Proceed to Checkout</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
